@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_presets"
+        android:icon="@drawable/ic_presets"
+        android:title="Presets" />
+    <item
+        android:id="@+id/nav_looper"
+        android:icon="@drawable/ic_looper"
+        android:title="Looper" />
+    <item
+        android:id="@+id/nav_amp_fx"
+        android:icon="@drawable/ic_amp"
+        android:title="Amp &amp; FX" />
+    <item
+        android:id="@+id/nav_midi_lab"
+        android:icon="@drawable/ic_midi"
+        android:title="MIDI Lab" />
+</menu>
